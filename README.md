@@ -29,7 +29,6 @@ The project utilizes a **Microservice Architecture** where two isolated containe
 ```bash
 git clone https://github.com/f-eighty7/site-watch.git
 cd site-watch
-
 ```
 
 
@@ -37,14 +36,12 @@ cd site-watch
 Create a `.env` file in the root directory:
 ```text
 WEBHOOK_URL=https://discord.com/api/webhooks/your_token_here
-
 ```
 
 
 3. **Launch with Docker Compose**:
 ```bash
-docker compose up --build
-
+docker compose up build
 ```
 
 
@@ -59,7 +56,6 @@ docker compose stop my_website
 
 # Start the website (Triggers "Recovery" Alert)
 docker compose start my_website
-
 ```
 
 ## 🛠 Tech Stack
