@@ -20,20 +20,23 @@ The project utilizes a **Microservice Architecture** where two isolated containe
 
 ### Prerequisites
 
-* Docker and Docker Compose installed.
-* A Discord Webhook URL.
+* **Docker & Docker Compose**: Must be installed on your local machine.
+* **Discord Server & Webhook URL**:
+> **Note:** To receive alerts, you must have access to a Discord server where you can create a Webhook. The process of setting up a Discord server and managing Webhook permissions is **outside the scope of this project**. Please refer to the [Official Discord Webhook Guide](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) to obtain your URL.
+
+
 
 ### Installation & Setup
 
 1. **Clone the repository**:
 ```bash
-git clone https://github.com/f-eighty7/site-watch.git
+git clone https://github.com/yourusername/site-watch.git
 cd site-watch
 ```
 
 
 2. **Configure Secrets**:
-Create a `.env` file in the root directory:
+Create a `.env` file in the root directory and paste your Discord URL:
 ```text
 WEBHOOK_URL=https://discord.com/api/webhooks/your_token_here
 ```
@@ -41,7 +44,7 @@ WEBHOOK_URL=https://discord.com/api/webhooks/your_token_here
 
 3. **Launch with Docker Compose**:
 ```bash
-docker compose up build
+docker compose up --build
 ```
 
 
@@ -60,6 +63,7 @@ docker compose start my_website
 
 ## 🛠 Tech Stack
 
-* **Language**: Python3 (Requests, Discord-Webhook).
+* **Language**: Python 3 (Requests, Discord-Webhook).
 * **Containerization**: Docker, Docker Compose.
 * **Quality Assurance**: Pylint (PEP 8 Compliance).
+---
